@@ -50,3 +50,12 @@ void insertionsort() { // procedure insertion sort
     }
 }
 
+void display() {
+    cout << endl;
+    cout << "==============================" << endl;
+    cout << "=======Element Array Setelah Diurutkan======" << endl;
+    cout << "==============================" << endl;
+
+    
+}
+
